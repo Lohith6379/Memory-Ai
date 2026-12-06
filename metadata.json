@@ -1,0 +1,6 @@
+{
+  "name": "SiteZip — Website Archive & Zip Exporter",
+  "description": "Inspect and export published websites into clean, self-contained downloadable ZIP archives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
